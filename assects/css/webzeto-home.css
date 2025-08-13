@@ -1,0 +1,1037 @@
+/* font-family-import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Sen:wght@400;700;800&display=swap');
+/* poppind */
+.links,
+.section1-content,
+.nav-button1,
+.nav-button2,
+.section2-headding,
+.section3-content,
+.card-content,
+.section4-sub-headding,
+.section4-content,
+.section5-headding,
+.section5-lower-content,
+.section5-card-content,
+.head ,
+.tail,
+.card-content,
+.right-info,
+.last-sec-content,
+.link-footer 
+ {
+    font-family: 'Poppins', sans-serif !important;
+}
+/* sen */
+.section1-headding,
+.section3-headding,
+.card-headding,
+.card-button,
+.section3-button ,
+.section4-headding,
+.section5-content,
+.bolded-section5-text,
+.section6-headding ,
+.section6-content ,
+.section8-right-content,
+.last-sec-headding ,
+.footer-headding,
+.footer-col-headding 
+ {
+    font-family: 'Sen', sans-serif !important;
+}
+
+/* body */
+* {
+    padding: 0;
+    margin: 0;
+    color: black !important;
+    /* font-family: 'Sen', sans-serif !important; */
+
+}
+
+/* nav bar */
+.header-container {
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+ul {
+    padding-left: 0rem;
+    margin-bottom: 0rem;
+    align-items: center;
+}
+
+.flex {
+    display: flex;
+}
+
+.navbar-list {
+    list-style: none;
+    padding-right: 50px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.links {
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+
+
+.nav-button1 {
+    background-color: #96cc52;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.nav-button2 {
+    background-color: #3484C0;
+    margin-left: 10px;
+    font-weight: 700;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.nav-button2,
+.nav-button1 {
+    color: white !important;
+    padding: 18px 27px 17px 27px;
+}
+
+.align {
+    align-items: center;
+}
+.margin-right-1{
+    margin-left: 50px;
+}
+.margin-right-2{
+    margin-left: 50px;
+}
+
+/* section1 */
+.section1-bg {
+    background-image: url(" /assects/images/section-1-bg.png") !important;
+    padding-top: 161px;
+    padding-bottom: 200px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.section1-headding {
+    font-size: 55px;
+    width: 57%;
+    font-weight: 400 !important;
+}
+
+.section1-content {
+    font-size: 17px;
+    max-width: 520px;
+    margin-bottom: 45px;
+    font-weight: 400;
+}
+
+.section1-button {
+    font-size: 21px !important;
+}
+
+.for-bold {
+    font-weight: 700;
+}
+
+/* section2 */
+.section2-bg {
+    background-color: #0c2c4f;
+}
+
+.section2-col {
+    padding: 0;
+}
+
+.section2-row {
+    padding-bottom: 58px;
+}
+
+.section2-headding {
+    color: #8dc349 !important;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    word-spacing: 19px;
+    text-align: center;
+    padding: 49px 0 0 0;
+}
+
+.section2-card {
+    background-color: white;
+    height: 86px;
+    width: 219px;
+    display: grid;
+    align-items: center;
+    border-radius: 7px;
+    justify-content: space-around;
+    cursor: pointer;
+    margin-top: 29px;
+}
+
+/* section3 */
+.section3-bg {
+    background-color: #f5f9fd;
+    padding-top: 100px;
+    padding-bottom: 101px;
+}
+
+.section3-headding {
+    font-size: 50px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.section3-content {
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 46px;
+}
+
+.section3-button {
+    background-color: #7ab036;
+    font-size: 21px;
+    font-weight: 700;
+    color: white !important;
+    padding: 18px 27px 17px 27px;
+    border-radius: 10px;
+}
+.sec3-top{
+    margin-top: 30px;
+}
+.section3-button:hover {
+    background-color: #3484C0 !important;
+}
+
+.card-headding {
+    font-weight: 700;
+    font-size: 23px;
+}
+
+.card-content {
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 0rem;
+    padding-bottom: 30px;
+}
+.card-button-margin1{
+    margin-top: 31px;
+}
+.card-button-margin2{
+    margin-top: 56px;
+}
+.card-button {
+    color: #88be44 !important;
+    font-size: 18px;
+    font-weight: 700;
+}
+.slider-buttons{
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    background-color: #84bb40;
+    padding: 7px;
+}
+.splide__arrow--prev{
+    position: absolute !important;
+    left: -50px !important;
+}
+.splide__arrow--next{
+    position: absolute !important;
+    right: -50px !important;
+}
+/* .card-button-margin2{
+    margin-top: 81px;
+}
+.card-button-margin1{
+    margin-top: 57px;
+} */
+.inner-div {
+    background-color: white;
+    padding: 40px 18px;
+    border-radius: 23px;
+    text-align: center;
+    height: 328px;
+    width: 359px;
+    cursor: pointer;
+}
+
+.inner-div:hover,
+.inner-div2:hover {
+    border-bottom: 1px solid #2a77d0;
+}
+
+.for-bottom {
+    margin-bottom: 50px;
+}
+
+/* section4 */
+.section4-sub-headding {
+    color: #8dc349 !important;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    word-spacing: 19px;
+    margin-bottom: 0rem;
+    margin-top: 40px;
+}
+
+.section4-headding {
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.section4-content {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.section4-button {
+    font-size: 21px !important;
+}
+
+.margin-bottom {
+    margin-bottom: 45px;
+}
+
+.section-margin {
+    margin-top: 128px;
+    margin-bottom: 139px;
+}
+
+.image {
+    position: relative;
+}
+
+.image::before {
+    content: '';
+    position: absolute;
+    background-color: #8cc248;
+    height: 298px;
+    width: 301px;
+    top: -10px;
+    left: -10px;
+    z-index: -1;
+    border-radius: 23px;
+}
+
+
+.image::after {
+    content: '';
+    position: absolute;
+    background-color: #3585e0;
+    height: 298px;
+    width: 301px;
+    border-radius: 23px;
+    bottom: -10px;
+    right: -10px;
+    z-index: -1;
+}
+
+.section4-image-adjust {
+    justify-content: space-around;
+    display: flex;
+}
+
+/* section5 */
+.section5-bg {
+    padding-bottom: 108px;
+}
+
+.section5-headding {
+    color: #8dc349 !important;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    word-spacing: 14px;
+    text-align: center;
+    padding: 34px 0 19px 0;
+    margin-bottom: 0rem;
+}
+
+.section5-content {
+    font-size: 50px;
+    text-align: center;
+}
+
+.section5-lower-content {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 64px;
+    font-weight: 500;
+}
+
+.section5-cards-inner-container {
+    display: flex;
+    align-items: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.left {
+    text-align: left;
+}
+
+.end {
+    justify-content: end;
+}
+
+.start {
+    justify-content: start;
+}
+
+.setting-top {
+    margin-top: 60px;
+}
+
+.toolkit-top {
+    margin-top: 78px;
+}
+
+.image-side-1 {
+    margin-right: 114.5px;
+    margin-left: 27px;
+}
+
+.image-side-2 {
+    margin-left: 114.5px;
+    margin-right: 27px;
+}
+.image-side-3{
+    margin-left: 27px;
+}
+.image-side-4{
+    margin-right: 27px;
+}
+
+.bolded-section5-text {
+    font-size: 35px;
+   
+}
+
+.section5-card-content {
+    font-size: 15.1px;
+    font-weight: 400;
+}
+
+/* sectin6 */
+.section6-bg {
+    text-align: center;
+    background-image: linear-gradient(rgba(12, 44, 79, 0.9), rgba(12, 44, 79, 0.9)), url(/assects/images/reviews-backgroud.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 287px;
+}
+
+.section-6-top-img {
+    margin-bottom: -328px;
+    position: relative;
+    text-align: center;
+}
+
+.section-6-top-img::before {
+    /* content: "";
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    bottom: 120px; */
+    content: "";
+    background-color: white;
+    width: 300px;
+    height: 100px;
+    position: absolute;
+    bottom: 120px;
+    right: 421px;
+}
+
+.section-6-top-img::after {
+    content: url(/assects/images/new-pic.png);
+    position: absolute;
+    bottom: -12px;
+    right: 312px;
+    z-index: -1;
+}
+
+.sticky {
+    position: sticky;
+}
+
+.section6-content {
+    margin-top: 30px;
+    font-size: 25px;
+    font-weight: 400;
+}
+.section6-content-1{
+    margin-bottom: 60px;
+}
+.head {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.tail {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.section6-headding {
+    font-size: 50px;
+    margin: 85px 0 63px 0;
+    font-weight: 400;
+}
+
+.for-border {
+    text-align: left;
+    padding: 37px 47px 53px 47px;
+    border: 1px solid white;
+    border-radius: 10px;
+    height: 431.5px;
+    margin: 10px;
+}
+
+.section6-block-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img-container {
+    margin-right: 16px;
+}
+
+.to-group {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.move-up {
+    margin-top: -120px;
+
+}
+
+.section6button {
+    margin-top: 59px;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 89px;
+}
+
+/* .section6-margin{
+    margin-bottom: ;
+} */
+
+/* section7 */
+.section7-art {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    background-color: #84bb40;
+    padding: 20px;
+}
+.sec7-margin-top{
+    margin-top: 30px;
+}
+.center {
+    margin-top: -11px;
+}
+
+.card-headding {
+    margin-top: 19px;
+}
+
+.img-bg {
+    background-color: #12365f !important;
+    padding-top: 40px;
+    border-radius: 23px 23px 0 0;
+}
+
+.inner-div2 {
+    border-radius: 23px;
+    text-align: center;
+    border-radius: 23px !important;
+    background-color: white;
+    margin: 10px;
+}
+
+.blue {
+    background-color: #3484C0 !important;
+}
+
+.img-adjust {
+    height: 216px;
+    width: 242px;
+    position: relative;
+}
+
+.img-bg::before {
+    position: absolute;
+    content: url(/assects/images/sec7-back-overlay.png);
+}
+
+/* section8 */
+.section8-bg {
+    position: relative;
+    overflow: hidden;
+}
+.pad-0{
+    padding: 0px !important;
+}
+.rightimg-bg {
+    background-image: url(/assects/images/section8-img.png);
+    width: 564px;
+    height: auto;
+    border-radius: 10px;
+    padding: 423px 18px 18px 18px !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.section8-right-card,
+.right-content,
+.inner-div2 {
+    cursor: pointer;
+}
+
+.section8-bg::before {
+    content: url("/assects/images/section8-bg-before.png");
+    position: absolute;
+    z-index: -1;
+
+    bottom: -482px;
+    right: 0;
+}
+.right-img {
+    display: contents;
+}
+.section8-right-card {
+    display: flex;
+    border-radius: 10px;
+}
+
+.right-content {
+    font-weight: 700;
+    font-size: 22px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.arrow-adj {
+    padding: 4px;
+}
+
+.blue-front {
+    color: #3484C0 !important;
+}
+
+.section8-headding {
+    margin-top: 126px !important;
+    margin: 0rem;
+    margin-bottom: 80px;
+}
+
+.right-content {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    padding: 20px 30px 0px 30px;
+}
+
+.section8-right-content {
+    margin-bottom: 0rem !important;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.section8-right-card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.section8-row {
+    margin-bottom: 68px;
+}
+.right-info{
+    font-size: 14px;
+    font-weight: 400;
+}
+.section8-button {
+    margin-bottom: 126px;
+}
+
+/* section9 */
+.section9-bg {
+    background-color: #2879d5;
+    height: 320px;
+    position: relative;
+    z-index: -1;
+
+}
+
+.section9-before {
+    position: relative;
+}
+
+.section9-before::after {
+    content: url(/assects/images/design-after.png);
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: -1;
+}
+
+/* .section9-before::before{
+    content: url(/assects/images/desig-besfore.png);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+
+} */
+.last-sec-overflow {
+    margin-top: -57px;
+}
+
+.last-sec-headding {
+    margin-top: 76px;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.last-sec-content {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.last-img-before {
+    position: relative;
+}
+
+.last-img-before::before {
+    content: url(/assects/images/section7-top-overflow.png);
+    height: 220px;
+    width: 244px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* footer */
+.footer-bg {
+    padding-top: 123px;
+    background-color: #0c2c4f;
+    position: relative;
+}
+
+.footer-headding {
+    color: white !important;
+    margin-top: 69px;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 0rem;
+}
+
+.white {
+    color: white !important;
+    text-decoration: none;
+}
+
+.lower-line {
+    background-color: #96cc52;
+    height: 2px;
+    width: 20px;
+    margin-bottom: 31px;
+}
+
+.footer-circle {
+    border-radius: 20px;
+    background-color: #1a2d43;
+    padding: 10px 15px;
+    margin-right: 7px;
+}
+
+.footer-circle:hover {
+    background-color: #96cc52 !important;
+}
+
+.footer-col-headding {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 0rem;
+}
+
+.footer-list {
+    list-style-type: none;
+    padding-left: 0rem !important;
+    margin-top: 48px;
+    margin-bottom: 50px;
+}
+
+.link-footer {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 35px;
+}
+
+.link-footer:hover {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.footer-long-line {
+    height: 1px;
+    width: 1140px;
+    background-color: #96cc52 !important;
+    margin-bottom: 46px;
+    width: 100%;
+}
+
+.footer-ending {
+    color: white !important;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 65px;
+    text-align: center;
+}
+
+.content {
+    font-size: 18px;
+    font-weight: 600;
+
+}
+
+.green {
+    color: #84bb40 !important;
+}
+
+.under {
+    text-decoration: underline;
+}
+
+.adjust {
+    margin-right: 8px;
+}
+/* responsive on sm */
+
+@media (max-width: 776px) {
+    *{
+        text-align: center !important;
+        justify-content: center !important;
+    }
+    .section1-bg{
+        padding: 50px 0 50px 0 !important;
+    }
+    .section1-headding {
+        text-align:center !important;
+        width:100% !important;
+        font-size: 25px;
+    }
+    .section3-headding{
+        font-size: 25px;
+    }
+    .section3-bg{
+        padding-bottom: 0 !important;
+    }
+    .right-content{
+        padding: 0 !important;
+    }
+    .width-50{
+        width: 50% !important;
+    }
+    .section4-headding{
+        font-size: 25px;
+    }
+    .section4-sub-headding{
+        font-size: 12px;
+    }
+    .section1-button,.section4-button,.section3-button,.section6button{
+        font-size: 14px !important;
+        font-weight: 600 !important;
+    }
+    .section8-right-card{
+        display: block;
+    }
+    .inner-div{
+        width: 100% !important;
+        margin-top: 30px;
+    }
+    .image-side-1{
+        margin-right: 0px;
+    }
+    .image-side-2{
+        margin-left: 0px;
+    }
+    .section-6-top-img{
+        display: none !important;
+    }
+    .inner-div2{
+        margin-top: 40px;
+        
+    }
+    .section9-bg{
+        height: auto;
+    }
+    .last-sec-overflow{
+        width: 500px;
+    }
+    .section2-col{
+        display: flex;
+    }
+    .lower-line{
+        display: none !important;
+    }
+    .footer-col-headding {
+        margin-top: 40px;
+    }
+    .footer-headding{
+        margin-bottom: 30px;
+    }
+    .section4-right-img{
+        width: 300px !important;
+    }
+    .section5-content,.bolded-section5-text,.section6-headding {
+        font-size: 25px;
+    }
+    .section6-headding {
+        margin: 0 0 20px 0!important;
+    }
+    .section6-content {
+        text-align: left !important;
+    }
+    .section6-content {
+        font-size: 16px;
+    }
+    .section6-block-container{
+        display: block;
+    }
+    .for-border{
+        height: auto;
+        padding: 20px;
+    }
+    .last-img-before{
+        display: none;
+    }
+    .section6-bg{
+        padding-top: 50px;
+    }
+    .rightimg-bg{
+        width: auto;
+    }
+    .section8-right-card{
+        margin-bottom: 30px;
+    }
+    .right-img{
+        align-items: center;
+    display: inline-flex;
+    }
+   
+    .section4-button,.section1-button{
+        margin-top: 10px;
+    }
+    .arrow-adj{
+        display: none;
+    }
+    .border-radius{
+        border-radius: 10px;
+        margin: 10px 0 10px 0 ;
+    }
+    .rightimg-bg {
+        width: 100%;
+    }
+    .section-6-top-img::before{
+        right: 209px;
+    }
+  }
+  /* for md */
+  @media (max-width:992px){
+    .image-side-1{
+        margin-right: 0px !important;
+    }
+    .width-50{
+        width: 50% !important;
+    }
+    .section1-headding{
+        width: 100% !important;
+    }
+    .image-side-2{
+        margin-left: 0px !important;
+    }
+    .section-6-top-img{
+        display: none;
+    }
+    .section6-bg{
+        padding-top: 50px;
+    }
+    .rightimg-bg {
+        width: 100%;
+    }
+    .footer-bg{
+        text-align: center;
+    }
+    .lower-line{
+        display: none;
+    }
+    .footer-col-headding {
+        margin-top: 40px;
+    }
+    .footer-headding{
+        margin-bottom: 40px;
+    }
+    .last-img-before{
+        display: none;
+    }
+    .margin-right-1{
+        margin-left: 0px !important;
+    }
+  }
+
+  @media (max-width: 1200px){
+    .margin-right-1{
+        margin-left: 10px !important;
+    }
+    .margin-right-2{
+        margin-left: 10px;
+    }
+    .section1-headding{
+        width: 80%;
+    }
+    .section4-right-img{
+        width: 460px;
+    }
+    .image{
+        margin: 70px;
+    }
+    .section6-content {
+        font-size: 22px;
+    }
+    .rightimg-bg {
+        width: 100%;
+    }
+  }
+  @media (max-width: 320px) {
+    .section6-content {
+        font-size: 14px !important;
+    }
+.to-group {
+    display: block !important;
+}
+.weblogo{
+    width: 200px !important;
+}
+  }
